@@ -1,1 +1,1 @@
-Welcome to the anagrams wiki!
+Welcome to the anagrams wiki! Looking at these pictures of you
